@@ -37,7 +37,7 @@ class SiteTests(unittest.TestCase):
             for href in re.findall(r'(?:href|src)="([^"#]+)"', html):
                 if href.startswith("http"):
                     continue
-                target = os.path.normpath(os.path.join(base, href))
+                target = os.path.normpath(os.path.join(base, href.split("?")[0]))
                 if href.endswith("/"):
                     target = os.path.join(target, "index.html")
                 self.assertTrue(os.path.exists(target), (r, href))
