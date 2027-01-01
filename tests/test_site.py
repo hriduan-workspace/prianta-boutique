@@ -1,6 +1,6 @@
 import os, re, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROUTES = ["", "collections", "products", "about", "contact"]
+ROUTES = ["", "collections", "products", "about", "contact", "new-arrivals", "dresses", "sarees", "abayas", "accessories", "sale"]
 
 def read(*p):
     with open(os.path.join(ROOT, *p), encoding="utf-8") as f:
@@ -49,8 +49,8 @@ class SiteTests(unittest.TestCase):
             cans.append(re.search(r'rel="canonical" href="([^"]+)"', html).group(1))
             self.assertIn('name="description"', html)
             self.assertIn("application/ld+json", html)
-        self.assertEqual(len(set(titles)), 5)
-        self.assertEqual(len(set(cans)), 5)
+        self.assertEqual(len(set(titles)), 11)
+        self.assertEqual(len(set(cans)), 11)
         for c in cans:
             self.assertTrue(c.startswith("https://hriduan-workspace.github.io/prianta-boutique"))
             self.assertTrue(c.endswith("/"))
@@ -78,7 +78,7 @@ class SiteTests(unittest.TestCase):
         sm = read("sitemap.xml")
         self.assertNotIn(".html", sm)
         self.assertNotIn("priantaboutique.com", sm)
-        self.assertEqual(sm.count("<url>"), 5)
+        self.assertEqual(sm.count("<url>"), 11)
         self.assertIn("hriduan-workspace.github.io/prianta-boutique/sitemap.xml", read("robots.txt"))
 
     def test_honesty_rules(self):
