@@ -2,7 +2,7 @@
 
 Editorial Burgundy website. Rebuilt from scratch on 1 January 2027 to match the approved concept exactly. Checkpoint approved by Hriduan on 1 January 2027. This rebuild update carries push plus GitHub Pages verification authorisation from Business Headquarter. No custom domain for now.
 
-Repository: `prianta-boutique` under `rdxsiam717-bot`. Pages host: `https://rdxsiam717-bot.github.io/prianta-boutique/`. Relative links keep every route correct under the project subpath.
+Repository: `prianta-boutique` under `hriduan-workspace`. Pages host: `https://hriduan-workspace.github.io/prianta-boutique/`. Relative links keep every route correct under the project subpath.
 
 ## Purpose
 

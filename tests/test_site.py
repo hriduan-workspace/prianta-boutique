@@ -52,7 +52,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(len(set(titles)), 5)
         self.assertEqual(len(set(cans)), 5)
         for c in cans:
-            self.assertTrue(c.startswith("https://rdxsiam717-bot.github.io/prianta-boutique"))
+            self.assertTrue(c.startswith("https://hriduan-workspace.github.io/prianta-boutique"))
             self.assertTrue(c.endswith("/"))
 
     def test_concept_structure(self):
@@ -79,7 +79,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn(".html", sm)
         self.assertNotIn("priantaboutique.com", sm)
         self.assertEqual(sm.count("<url>"), 5)
-        self.assertIn("github.io/prianta-boutique/sitemap.xml", read("robots.txt"))
+        self.assertIn("hriduan-workspace.github.io/prianta-boutique/sitemap.xml", read("robots.txt"))
 
     def test_honesty_rules(self):
         allhtml = "".join(self.pages().values())
