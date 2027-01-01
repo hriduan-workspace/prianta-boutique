@@ -45,7 +45,7 @@ Static pages only. No external fonts. No external scripts. No tracking. Inline S
 
 ## Interlink map
 
-SwiftHaul carries the planned delivery route. Lexbridge carries planned legal support. The shared network footer lists every Omor company with its role. Live URLs join after approval for each site. Farzan Foundation stays connected through Omor Consortium only.
+SwiftHaul carries the planned delivery route. Lexbridge carries planned legal support. The shared network footer lists every Omor company with its role. Live URLs join after approval for each site. Farzana Foundation stays connected through Omor Consortium only.
 
 ## Deployment boundary
 
