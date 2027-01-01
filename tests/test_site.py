@@ -113,6 +113,14 @@ class SiteTests(unittest.TestCase):
         self.assertIn(base + "/sitemap.xml", read("robots.txt"))
         self.assertIn(base + "/", read("sitemap.xml"))
 
+    def test_concept_photography(self):
+        css = read("assets", "images.css")
+        self.assertGreaterEqual(css.count("data:image/jpeg;base64,"), 11)
+        for cls in ["img-hero", "img-occ-everyday", "img-occ-festive", "img-occ-modest",
+                    "img-occ-bridal", "img-prod-maroon", "img-prod-blush", "img-prod-noir", "img-prod-ivory"]:
+            self.assertIn("." + cls, css)
+        self.assertIn("img-hero", self.pages()[""])
+
     def test_page_weight(self):
         for r in ROUTES:
             self.assertLess(os.path.getsize(os.path.join(ROOT, r, "index.html")), 80 * 1024, r)

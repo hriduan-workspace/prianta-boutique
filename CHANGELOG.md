@@ -15,3 +15,9 @@
 - Custom domain skipped. GitHub Pages project host only. Relative links for the project subpath.
 - Push plus Pages verification authorised for this rebuild update only.
 - Central base URL configuration added. Custom domain switch later needs one change in site.config.json plus rebuild plus push.
+
+## Exact design correction. 1 January 2027
+
+- Concept photography replaces illustrative SVG art across hero plus occasion cards plus product cards plus editorial panels.
+- Hero proportions plus arch radius plus season tag position matched to the approved concept.
+- Module order rechecked against the concept. Header plus hero plus occasion plus editorial panels plus featured samples plus care columns plus Prianta circle plus footer.
