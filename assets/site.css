@@ -23,7 +23,7 @@ nav.main a[aria-current="page"]{border-bottom:2px solid var(--gold)}
 h1{font-family:var(--display);font-size:clamp(2.7rem,6vw,4.9rem);line-height:1.03;font-weight:600;margin:.7rem 0 1rem}
 h1 em{color:var(--accent)}
 h2{font-family:var(--display);font-size:clamp(1.9rem,3.6vw,3rem);font-weight:600;line-height:1.12;margin:.35rem 0 .7rem}
-h3{font-family:var(--display);font-size:1.28rem;margin:.35rem 0}
+h3{font-family:var(--display);font-size:1.28rem;margin:.35rem 0 .35rem -.16em;padding-left:.16em}
 .lede{color:var(--muted);max-width:32rem;font-size:1.07rem}
 .cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0}
 .btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--btn);color:var(--btn-text);text-decoration:none;padding:.82rem 1.55rem;border-radius:999px;border:1px solid var(--btn);font-weight:600;min-height:44px}
