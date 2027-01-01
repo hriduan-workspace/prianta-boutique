@@ -14,3 +14,4 @@
 - Copy paraphrased for a premium connected professional presence. Comma rule checked.
 - Custom domain skipped. GitHub Pages project host only. Relative links for the project subpath.
 - Push plus Pages verification authorised for this rebuild update only.
+- Central base URL configuration added. Custom domain switch later needs one change in site.config.json plus rebuild plus push.

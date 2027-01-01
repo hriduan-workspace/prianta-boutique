@@ -101,6 +101,18 @@ class SiteTests(unittest.TestCase):
             self.assertIn('class="skip"', html)
             self.assertEqual(html.count("<h1"), 1)
 
+    def test_central_base_url_config(self):
+        import json as _json
+        cfg = _json.loads(read("site.config.json"))
+        base = cfg["baseUrl"].rstrip("/")
+        for html in self.pages().values():
+            can = re.search(r'rel="canonical" href="([^"]+)"', html).group(1)
+            self.assertTrue(can.startswith(base), can)
+            og = re.search(r'property="og:url" content="([^"]+)"', html).group(1)
+            self.assertTrue(og.startswith(base), og)
+        self.assertIn(base + "/sitemap.xml", read("robots.txt"))
+        self.assertIn(base + "/", read("sitemap.xml"))
+
     def test_page_weight(self):
         for r in ROUTES:
             self.assertLess(os.path.getsize(os.path.join(ROOT, r, "index.html")), 80 * 1024, r)
