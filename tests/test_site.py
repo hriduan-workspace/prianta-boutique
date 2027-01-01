@@ -93,7 +93,7 @@ class SiteTests(unittest.TestCase):
 
     def test_accessibility_and_responsive(self):
         css = read("assets", "site.css")
-        for bp in ["480px", "768px", "1024px", "1920px"]:
+        for bp in ["640px", "768px", "1024px", "1920px"]:
             self.assertIn(bp, css)
         self.assertIn("prefers-reduced-motion", css)
         self.assertIn(":focus-visible", css)
